@@ -1,0 +1,23 @@
+Name:          Nagawa Esther
+Reg. number:   VU-BBC-2607-5246-DAY
+Role:          Group leader, repository manager and problem analyst
+What I produced:
+  - Input-Process-Output table (design/ipo_table.pdf)
+  - Rules list for Case 20 Version B: rates, valid ranges, boundary values
+    and rejection cases (design/rules.txt)
+  - Created the group organisation (VU-Coursework-Group10) and the public
+    repository ICT1202-CW1-G10, and added all members with write access
+  - Set up the folder structure (src, design, tests, contributions)
+  - README.txt: repository details, case and version, members and roles,
+    rates and limits, compile and run steps
+  - Group work plan with roles, deadlines and personal test rows
+  - Tagged the final commit (cw1-final) and built the final ZIP
+  - Personal test row 6 screenshot (tests/row6_Nagawa.png)
+My main commits (short commit IDs):
+  c6d8a59 Initial commit
+  <id> Add folder structure and README template
+  <id> Add group members and roles to README
+  <id> Add IPO table for Case 20 Version B
+  <id> Add rules list for Case 20 Version B
+  <id> Add contribution statement for Nagawa Esther
+  <id> Add personal test row 6 screenshot
