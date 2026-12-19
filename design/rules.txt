@@ -1,0 +1,61 @@
+CASE 20, SACCO LOANS, VERSION B - RULES LIST
+Group: D-G10 (Day cohort)
+Client: The loans officer of a savings and credit cooperative (SACCO)
+Rule: Interest by loan type, each type at its own fixed rate.
+
+1. LOAN TYPES AND RATES
+   Code 1 = School fees loan  -> 10% interest
+   Code 2 = Business loan     -> 15% interest
+   Code 3 = Emergency loan    ->  5% interest
+   Interest is flat: charged once on the whole loan amount.
+
+2. CALCULATIONS
+   Interest       = loan amount x rate / 100
+   Total to repay = loan amount + interest
+   All money is in whole Uganda shillings (UGX), stored as int.
+   Multiply before dividing so no shillings are lost.
+   Largest value: 20,000,000 x 15 = 300,000,000, which fits in an int.
+
+3. INPUTS AND VALID VALUES (asked in this order)
+   Input 1: Loan type    -> valid values: 1, 2 or 3 only
+   Input 2: Loan amount  -> valid values: 100,000 to 20,000,000 UGX
+                            (both 100,000 and 20,000,000 are allowed)
+
+4. BOUNDARY VALUES
+   Loan type:   1 and 3 are the edges (valid); 0 and 4 are invalid
+   Loan amount: 100,000 and 20,000,000 are the edges (valid)
+                99,999 and 20,000,001 are just outside (invalid)
+
+5. REJECTION RULES
+   a) Loan type not 1, 2 or 3:
+      Message: "Invalid loan type. Loan type must be 1, 2 or 3."
+   b) Loan amount below 100,000 or above 20,000,000:
+      Message: "Invalid loan amount. Amount must be from 100,000 to
+      20,000,000 UGX."
+   c) Letters or symbols typed instead of a number:
+      Message names the input that was wrong.
+   In every case: the program stops, no interest is worked out,
+   and no slip or total is printed.
+
+6. OUTPUT (SLIP) RULES
+   At start: program name, SACCO name and "Group D-G10".
+   The slip shows, lined up, in UGX:
+     - Loan type (name and code)
+     - Loan amount
+     - Interest rate (%)
+     - Interest
+     - Total to repay
+   Plus our extensions: slip number, date and time, and a suggested
+   monthly instalment over 12 months.
+
+7. WHICH TEST ROW CHECKS WHICH RULE
+   Row 0: smallest school fees loan (100,000 at 10%)
+   Row 1: smallest business loan (100,000 at 15%)
+   Row 2: smallest emergency loan (100,000 at 5%)
+   Row 3: school fees loan, middle amount (2,500,000)
+   Row 4: largest business loan (20,000,000 at 15%)
+   Row 5: largest emergency loan (20,000,000 at 5%)
+   Row 6: business loan, uneven amount (1,234,500)
+   Row 7: school fees loan (750,000)
+   Row 8: invalid loan type (0) -> rejected, no slip
+   Row 9: amount below 100,000 (99,999) -> rejected, no slip
