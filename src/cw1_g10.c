@@ -6,6 +6,8 @@
 #define MAX_LOAN 20000000
 int main(void)
 {
+    int loan_type;
+    int loan_amount;
     /* Program heading */
     printf("====================================\n");
     printf("       SACCO LOAN CALCULATOR\n");
@@ -27,5 +29,12 @@ int main(void)
     printf("------------------------------------\n");
     printf("Minimum: UGX %d\n", MIN_LOAN);
     printf("Maximum: UGX %d\n", MAX_LOAN);
+    /* Read the loan type */
+    printf("\nEnter loan type (1, 2 or 3): ");
+    scanf("%d", &loan_type);
+
+    /* Read the loan amount */
+    printf("Enter loan amount in UGX: ");
+    scanf("%d", &loan_amount);
     return 0;
 }
