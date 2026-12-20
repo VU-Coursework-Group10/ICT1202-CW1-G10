@@ -1,77 +1,56 @@
-CASE 20, SACCO LOANS, VERSION B - PSEUDOCODE
-Group: D-G10 (Day cohort)
-Client: The loans officer of a savings and credit cooperative (SACCO)
-Course: ICT 1202 / 1203 Programming Fundamentals - Coursework One
-
-Part 1 (START, header, inputs and validation) by: Isabirye Stuart (VU-BBC-2607-1296-DAY)
-Part 2 (calculation, output slip, extensions, END) by: Mwambazi Banista (VU-BSF-2607-1146-DAY)
-
-========================================================================
-PART 1: START, HEADER, INPUTS AND VALIDATION (Isabirye Stuart)
-========================================================================
+CASE 20 - SACCO LOANS - VERSION B
+GROUP D-G10
+PSEUDOCODE - PART 1 ONLY (ISABIRYE STUART)
 
 START
 
-    // 1. Declare named constants (from design/ipo_table.pdf and design/rules.txt)
-    CONSTANT SCHOOL_FEES_RATE  = 10        // 10% flat interest for loan type 1
-    CONSTANT BUSINESS_RATE     = 15        // 15% flat interest for loan type 2
-    CONSTANT EMERGENCY_RATE    = 5         //  5% flat interest for loan type 3
-    CONSTANT MIN_LOAN          = 100000    // Minimum valid loan amount (UGX)
-    CONSTANT MAX_LOAN          = 20000000  // Maximum valid loan amount (UGX)
-    CONSTANT INSTALMENT_MONTHS = 12        // Months for suggested monthly instalment
+    SET SCHOOL_FEES_RATE = 10
+    SET BUSINESS_RATE = 15
+    SET EMERGENCY_RATE = 5
+    SET MIN_LOAN = 100000
+    SET MAX_LOAN = 20000000
 
-    // 2. Declare input variables (whole numbers)
-    DECLARE loanType   AS INTEGER
-    DECLARE loanAmount AS INTEGER
+    OUTPUT "SACCO LOAN CALCULATOR"
+    OUTPUT "Client: SACCO Loans Officer"
+    OUTPUT "Group: D-G10"
+    OUTPUT "Case 20, Version B"
 
-    // 3. Display program header
-    DISPLAY "=============================================="
-    DISPLAY "       SACCO LOAN REPAYMENT CALCULATOR"
-    DISPLAY "       SACCO Name: Victoria SACCO"    // Match final SACCO name in src/cw1_g10.c
-    DISPLAY "       Group D-G10 | Case 20, Version B"
-    DISPLAY "=============================================="
-    DISPLAY ""
-
-    // 4. Prompt for and read loan type (Input 1)
-    DISPLAY "Select Loan Type:"
-    DISPLAY "  1 - School fees loan (10% flat interest)"
-    DISPLAY "  2 - Business loan    (15% flat interest)"
-    DISPLAY "  3 - Emergency loan   ( 5% flat interest)"
-    DISPLAY "Enter loan type (1, 2 or 3): "
+    OUTPUT "Select loan type:"
+    OUTPUT "1 - School fees loan (10%)"
+    OUTPUT "2 - Business loan (15%)"
+    OUTPUT "3 - Emergency loan (5%)"
+    OUTPUT "Enter loan type (1, 2 or 3):"
     INPUT loanType
 
-    // 5. Validate loan type (reject non-numeric input or values other than 1, 2 or 3)
-    IF loanType IS NOT a valid integer THEN
-        DISPLAY "Invalid loan type. Please enter a number (1, 2 or 3)."
-        STOP   // End program immediately: no calculation, no slip, no total
-    ENDIF
+    IF loanType is not a complete whole-number input THEN
+        OUTPUT "Invalid loan type. Enter a whole number: 1, 2 or 3."
+    ELSE
+        IF loanType < 1 OR loanType > 3 THEN
+            OUTPUT "Invalid loan type. Loan type must be 1, 2 or 3."
+        ELSE
+            OUTPUT "Enter loan amount in UGX (100000 to 20000000):"
+            INPUT loanAmount
 
-    IF loanType != 1 AND loanType != 2 AND loanType != 3 THEN
-        DISPLAY "Invalid loan type. Loan type must be 1, 2 or 3."
-        STOP   // End program immediately: no calculation, no slip, no total
-    ENDIF
+            IF loanAmount is not a complete whole-number input THEN
+                OUTPUT "Invalid loan amount. Enter a whole number."
+            ELSE
+                IF loanAmount < MIN_LOAN OR loanAmount > MAX_LOAN THEN
+                    OUTPUT "Invalid loan amount. Enter 100000 to 20000000 UGX."
+                ELSE
+                    [BANISTA ADDS PART 2 HERE: select interest rate,
+                     calculate interest and total, print the loan slip]
+                END IF
+            END IF
+        END IF
+    END IF
 
-    // 6. Prompt for and read loan amount in whole UGX (Input 2)
-    DISPLAY "Enter loan amount in UGX (100,000 to 20,000,000): "
-    INPUT loanAmount
+END
 
-    // 7. Validate loan amount (reject non-numeric input or out-of-range amounts)
-    IF loanAmount IS NOT a valid integer THEN
-        DISPLAY "Invalid loan amount. Please enter a whole number from 100,000 to 20,000,000 UGX."
-        STOP   // End program immediately: no calculation, no slip, no total
-    ENDIF
-
-    IF loanAmount < MIN_LOAN OR loanAmount > MAX_LOAN THEN
-        DISPLAY "Invalid loan amount. Amount must be from 100,000 to 20,000,000 UGX."
-        STOP   // End program immediately: no calculation, no slip, no total
-    ENDIF
-
-// =====================================================================
-// PART 2: CALCULATION, OUTPUT SLIP, EXTENSIONS, END (Mwambazi Banista)
-// Continue below with:
-//   - Select interest rate and loan type name based on loanType
-//   - Calculate interest = loanAmount * rate / 100 and total = loanAmount + interest
-//   - Compute extensions (slip number, date/time, 12-month monthly instalment)
-//   - OUTPUT formatted repayment slip in UGX
-//   - END
-// =====================================================================
+NOTE FOR THE GROUP:
+- The bracketed handoff is not a C statement and must be replaced by Banista's
+  actual Part 2 pseudocode before the final group file is submitted.
+- In each invalid branch, only the error message is displayed; calculations
+  and the loan slip are inside the valid-input branch.
+- Do not include automatic date/time or 12-month instalments unless the
+  group first approves those extensions and confirms they use taught topics.
+- Agree on one business name/header with the coders so all documents match.
