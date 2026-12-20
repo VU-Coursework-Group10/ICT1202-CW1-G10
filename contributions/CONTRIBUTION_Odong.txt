@@ -1,0 +1,21 @@
+ICT 1202 — COURSEWORK ONE
+
+Name: Odong George Emmanuel  
+Registration Number:** [Enter full registration number]  
+Role: Coder  
+Group: D-G10  
+Case: 20, Version B
+
+What I produced:
+
+I worked on the initial C program in src/cw1_g10.c. My contribution included the program heading and loan-type menu, named constants for the three interest rates and loan limits, and variables and keyboard input prompts for the loan type and loan amount.
+
+I built and ran my work. i used Code::Blocks and pushed the source-code changes to the group's GitHub repository.
+
+My main Git commits:
+
+- 82b39d4 — Add SACCO program heading and loan type menu.
+- 8b6bafe — Add SACCO interest rate and loan limit constants.
+- 34e202d — Add SACCO loan input variables and prompts.
+
+Personal test: Row 1 — to be completed when the full program is ready.
