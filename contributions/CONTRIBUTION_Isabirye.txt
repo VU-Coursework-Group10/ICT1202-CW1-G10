@@ -12,5 +12,5 @@ What I produced:
     once src/cw1_g10.c is finalized]
 My main commits (short commit IDs):
     45f5fa3 docs(design): add Part 1 of pseudocode (START, header, inputs and validation)
-    <id> docs(contributions): add contribution statement for Isabirye Stuart
+    d731ccb docs(contributions): add contribution statement for Isabirye Stuart
     <id> Add personal test row 6 screenshot
