@@ -1,0 +1,16 @@
+Name:          Isabirye Stuart
+Reg. number:   VU-BBC-2607-1296-DAY
+Role:          Pseudocode writer
+What I produced:
+  - Part 1 of the program pseudocode (design/pseudocode.txt): START,
+    named constants from the IPO table, program header display, loan type
+    prompt and input, loan type validation (non-numeric and invalid code
+    rejection with no slip), loan amount prompt and input, and loan amount
+    validation (non-numeric and 100,000 to 20,000,000 UGX boundary checks
+    with no slip)
+  - Personal test row 6 screenshot (tests/row6_Isabirye.png) [to be added
+    once src/cw1_g10.c is finalized]
+My main commits (short commit IDs):
+    45f5fa3 docs(design): add Part 1 of pseudocode (START, header, inputs and validation)
+    <id> docs(contributions): add contribution statement for Isabirye Stuart
+    <id> Add personal test row 6 screenshot
