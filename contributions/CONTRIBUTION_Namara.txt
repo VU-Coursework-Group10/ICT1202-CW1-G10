@@ -6,7 +6,7 @@ What I contributed:
     each with what we chose, what else we considered and why
   - Committed the updated README.txt sections on our extensions and on how to
     compile, run and use the program
-  - [to be added] Personal test row 0 screenshot (tests/row0_Namara.png)
+  - Personal test row 0 screenshot (tests/row0_Namara.png)
 My main commits (short commit IDs):
     0d4fc34 Add design decision log and update README run instructions
-    <id> Add personal test row 0 screenshot
+    682d327 Add personal test row 0 screenshot
