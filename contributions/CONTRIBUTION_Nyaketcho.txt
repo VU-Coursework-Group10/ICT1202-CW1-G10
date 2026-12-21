@@ -6,7 +6,7 @@ What I contributed:
     that is not 1, 2 or 3, a loan amount outside 100,000 to 20,000,000 UGX,
     and input that is not a whole number. Each error message names the wrong
     input, and the program stops without printing a slip
-  - [to be added] Personal test row 5 screenshot (tests/row5_Nyaketcho.png)
+  - Personal test row 5 screenshot (tests/row5_Nyaketcho.png)
 My main commits (short commit IDs):
     4479c86 Add input validation for loan type and loan amount
-    <id> Add personal test row 5 screenshot
+    0314eda Add personal test row 5 screenshot
