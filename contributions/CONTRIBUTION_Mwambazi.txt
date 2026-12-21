@@ -1,0 +1,13 @@
+Name:          Mwambazi Banista
+Reg. number:   VU-BSF-2607-1146-DAY
+Role:          Pseudocode writer
+What I produced:
+  - Part 2 of the program pseudocode (design/pseudocode.txt): choosing the
+    interest rate from the loan type, calculating the interest and total to
+    repay, the extensions (slip number, date and time, 12-month instalment)
+    and the output of the loan slip
+  - [to be added] Check that the pseudocode matches the final src/cw1_g10.c
+  - [to be added] Personal test row 6 screenshot (tests/row6_Mwambazi.png)
+My main commits (short commit IDs):
+    2c7ef9b Add Part 2 of pseudocode (calculation, extensions and loan slip)
+    <id> Add personal test row 6 screenshot
