@@ -84,11 +84,3 @@ START
     END IF
 
 END
-
-NOTE FOR THE GROUP:
-- In each invalid branch, only the error message is displayed; calculations
-  and the loan slip are inside the valid-input branch.
-- The extensions (slip number, date and time, 12-month instalment) follow
-  README.txt, rules.txt and the IPO table. If the coders change them, update
-  Part 2 to match.
-- Agree on one business name/header with the coders so all documents match.

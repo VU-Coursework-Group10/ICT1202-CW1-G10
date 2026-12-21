@@ -8,9 +8,9 @@ What I produced:
     rejection with no slip), loan amount prompt and input, and loan amount
     validation (non-numeric and 100,000 to 20,000,000 UGX boundary checks
     with no slip)
-  - Personal test row 6 screenshot (tests/row6_Isabirye.png) [to be added
-    once src/cw1_g10.c is finalized]
+  - Personal test row 6 screenshot (tests/row6_Isabirye.png)
 My main commits (short commit IDs):
     45f5fa3 docs(design): add Part 1 of pseudocode (START, header, inputs and validation)
+    d840b1e Revise SACCO pseudocode input validation
     d731ccb docs(contributions): add contribution statement for Isabirye Stuart
-    <id> Add personal test row 6 screenshot
+    5010745 Add personal test row 6 screenshot
