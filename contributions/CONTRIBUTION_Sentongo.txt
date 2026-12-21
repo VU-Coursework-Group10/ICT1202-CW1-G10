@@ -1,0 +1,12 @@
+Name:          Sentongo Joseph
+Reg. number:   VU-BIT-2607-3942-DAY
+Role:          Coder
+What I contributed:
+  - Committed the calculation and loan slip code in src/cw1_g10.c: the
+    interest rate chosen from the loan type (if / else if / else), the flat
+    interest and total to repay in whole shillings, and the lined-up slip
+    in UGX
+  - [to be added] Personal test row 2 screenshot (tests/row2_Sentongo.png)
+My main commits (short commit IDs):
+    2ad87cf Add interest calculation by loan type and loan slip
+    <id> Add personal test row 2 screenshot
