@@ -7,9 +7,9 @@ What I produced:
   (tests/expected_results.txt), prepared ahead of the calculation and
   validation code being finished, so testing can move fast once it lands
 - Committed the screenshots for rows 0-4 (tests/row0.png - row4.png)
-- [to be added] Personal test row screenshot, row 6 (tests/row6_Ssimwogerere.png)
+- Personal test row screenshot, row 6 (tests/row6_Ssimwogerere.png)
 
 My main commits (short commit IDs):
     b801474 Add expected test results reference for rows 0-4 and personal row 6
     ef46498 Add test screenshots for rows 0 to 4
-    <id> Add personal test row 6 screenshot
+    3f20fd8 Add personal test row 6 screenshot
