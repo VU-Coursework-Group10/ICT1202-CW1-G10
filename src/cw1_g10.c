@@ -16,6 +16,7 @@ int main(void)
 {
     int loan_type;
     int loan_amount;
+    char next;  /* the character typed right after a number */
     int rate;
     int interest;
     int total;
@@ -48,11 +49,31 @@ int main(void)
 
     /* Read the loan type */
     printf("\nEnter loan type (1, 2 or 3): ");
-    scanf("%d", &loan_type);
+    /* A whole number must be followed by Enter, so abc, 1.5 and 2x are rejected.
+       %9d reads at most 9 digits, so a huge number cannot overflow the int */
+    if (scanf("%9d%c", &loan_type, &next) != 2 || next != '\n')
+    {
+        printf("\nInvalid loan type. Enter a whole number: 1, 2 or 3.\n");
+        return 1;
+    }
+    if (loan_type < 1 || loan_type > 3)
+    {
+        printf("\nInvalid loan type. Loan type must be 1, 2 or 3.\n");
+        return 1;
+    }
 
     /* Read the loan amount */
     printf("Enter loan amount in UGX: ");
-    scanf("%d", &loan_amount);
+    if (scanf("%9d%c", &loan_amount, &next) != 2 || next != '\n')
+    {
+        printf("\nInvalid loan amount. Enter a whole number.\n");
+        return 1;
+    }
+    if (loan_amount < MIN_LOAN || loan_amount > MAX_LOAN)
+    {
+        printf("\nInvalid loan amount. Enter %d to %d UGX.\n", MIN_LOAN, MAX_LOAN);
+        return 1;
+    }
 
     /* Choose the interest rate and loan name from the loan type */
     if (loan_type == 1)
