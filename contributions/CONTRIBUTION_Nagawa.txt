@@ -21,4 +21,4 @@ My main commits (short commit IDs):
     fb9f6e0 Add rules list for Case 20 Version B
     1581877 Add IPO table for Case 20 Version B
     eb4223f Mark PDF and image files as binary
-    <id> Add personal test row 6 screenshot
+    169f592 Add personal test row 6 screenshot
