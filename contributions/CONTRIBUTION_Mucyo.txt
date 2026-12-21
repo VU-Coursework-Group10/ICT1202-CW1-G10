@@ -6,8 +6,7 @@ What I contributed:
     from the date and time, the date and time on the slip, and the monthly
     instalment over 12 months, rounded up to a whole shilling
   - Committed the INSTALMENT_MONTHS constant and the program's heading comment
-  - [to be added] Final clean-up and GCC compile check of the finished code
-  - [to be added] Personal test row 2 screenshot (tests/row2_Mucyo.png)
+  - Personal test row 2 screenshot (tests/row2_Mucyo.png)
 My main commits (short commit IDs):
     f3a7449 Add slip number, date and time, and 12-month instalment
-    <id> Add personal test row 2 screenshot
+    8ba08a6 Add personal test row 2 screenshot
