@@ -17,7 +17,7 @@ My main commits (short commit IDs):
     c6d8a59 Initial commit
     ee5c88f Add folder structure, README template and folder guides
     0953438 Add group members, roles and extensions to README
-    2e43e7d Add contribution statement for Nagawa Esther
+    2e43e7d , 84eedfe Add contribution statement for Nagawa Esther
     fb9f6e0 Add rules list for Case 20 Version B
     1581877 Add IPO table for Case 20 Version B
     eb4223f Mark PDF and image files as binary
