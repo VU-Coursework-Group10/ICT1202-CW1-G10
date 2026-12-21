@@ -34,7 +34,7 @@ Total to repay = loan amount + interest
 Valid loan amount: 100,000 to 20,000,000 UGX
 
 OUR EXTENSIONS
-1. Slip number: every slip shows a unique slip number made from the date and time
+1. Slip number: every slip shows a slip number made from the date and time
    (for example SL-20261221-143502), so the loans officer can file and trace it.
 2. Monthly instalment: the slip shows a suggested monthly payment if the total is
    repaid over 12 months (total / 12, rounded up to the next shilling).
@@ -42,9 +42,18 @@ OUR EXTENSIONS
 
 HOW TO COMPILE AND RUN
 Code::Blocks / Dev-C++: open src/cw1_g10.c, then Build and Run.
-Command line (GCC):
+Command line (GCC), from the main folder:
     gcc src/cw1_g10.c -o cw1_g10
-    ./cw1_g10        (Windows: cw1_g10.exe)
+    ./cw1_g10        (Windows: .\cw1_g10.exe)
+
+Using the program:
+1. Type the loan type (1, 2 or 3) and press Enter.
+2. Type the loan amount in UGX and press Enter. Use digits only, without commas
+   or spaces, for example 1234500.
+3. The program prints the loan repayment slip.
+If an input is wrong, the program names it, prints no slip and ends. Run the
+program again to try another value.
+Example: type 2 and amount 1234500 give interest 185175 and total 1419675.
 
 FOLDERS
 src/            C source code

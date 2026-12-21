@@ -1,0 +1,64 @@
+DESIGN DECISION LOG
+Case 20, SACCO Loans, Version B
+Group D-G10
+
+Decision 1: How to store money amounts
+We chose: int, in whole shillings
+We also considered: float
+Why: UGX has no cents, and int avoids rounding errors on the slip. The
+largest value the program works out is 20,000,000 x 15 = 300,000,000, which
+fits in an int.
+
+Decision 2: How to choose the interest rate
+We chose: if / else if / else on the loan type
+We also considered: switch
+Why: There are only three loan types, and each one needs just a name and a
+rate, so the chain is short and easy to follow. The loan type has already
+been checked, so the final else can only mean an emergency loan. A switch
+would also work, and would suit the SACCO better if it added many more types.
+
+Decision 3: Where to keep the rates and limits
+We chose: named constants at the top of the program (#define), such as
+BUSINESS_RATE and MAX_LOAN
+We also considered: typing the numbers directly where they are used
+Why: If the SACCO changes a rate or a limit, it is changed in one place. The
+menu, the calculation and the amount error message all use the same constant,
+so they cannot disagree.
+
+Decision 4: The order of the interest calculation
+We chose: loan amount * rate / 100 (multiply first, then divide)
+We also considered: loan amount * (rate / 100)
+Why: With int, 15 / 100 is 0, so dividing first would make every loan free of
+interest. Multiplying first gives the right answer, for example 185,175 on a
+business loan of 1,234,500.
+
+Decision 5: What to do when an input is wrong
+We chose: show a message that names the wrong input, then end the program
+We also considered: asking for the value again until it is correct
+Why: The client's rule is that a rejected loan gets no slip and no total.
+Ending at once means nothing can be calculated from a wrong value. Asking
+again would need a loop, which this coursework does not require.
+
+Decision 6: How to check that a whole number was typed
+We chose: check the value scanf returns, and check that the number is
+followed by Enter
+We also considered: scanf("%d") with only a range check
+Why: With a plain %d, 1.5 is read as 1 and accepted as a school fees loan, and
+letters leave the variable without a value. Our check rejects both. The
+program also reads at most 9 digits, so a very long number cannot overflow
+the int and look like a valid amount.
+
+Decision 7: How to round the monthly instalment
+We chose: round up to the next whole shilling
+We also considered: normal int division, which rounds down
+Why: Rounding down would leave the loan slightly unpaid after 12 months. For a
+total of 1,419,675, paying 118,306 a month leaves 3 shillings unpaid, but
+118,307 covers the full amount.
+
+Decision 8: How to make the slip number
+We chose: build it from the date and time, such as SL-20261221-143502
+We also considered: a counter (1, 2, 3, ...)
+Why: A counter would start again at 1 each time the program runs, unless it
+was saved in a file. The date and time gives a new number for each slip and
+shows the loans officer when it was printed. The limit is that two slips
+printed in the same second would share a number.
