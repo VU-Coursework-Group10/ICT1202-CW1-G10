@@ -18,4 +18,15 @@ My main Git commits:
 - 8b6bafe — Add SACCO interest rate and loan limit constants.
 - 34e202d — Add SACCO loan input variables and prompts.
 
-Personal test: Row 1 — to be completed when the full program is ready.
+PERSONAL TEST EVIDENCE
+Assigned test row: Row 1
+Loan type: 2 (Business)
+Loan amount: UGX 100,000
+Interest rate: 15%
+Expected interest: UGX 15,000
+Actual interest: UGX 15,000
+Expected total repayment: UGX 115,000
+Actual total repayment: UGX 115,000
+Test result: PASS
+Screenshot: tests/row1_Odong.png
+Screenshot commit ID: 74ea260
