@@ -1,0 +1,13 @@
+Name:          Mucyo Sedrick
+Reg. number:   VU-BIT-2607-3312-DAY
+Role:          Coder
+What I contributed:
+  - Committed the three extensions in src/cw1_g10.c: the slip number made
+    from the date and time, the date and time on the slip, and the monthly
+    instalment over 12 months, rounded up to a whole shilling
+  - Committed the INSTALMENT_MONTHS constant and the program's heading comment
+  - [to be added] Final clean-up and GCC compile check of the finished code
+  - [to be added] Personal test row 2 screenshot (tests/row2_Mucyo.png)
+My main commits (short commit IDs):
+    f3a7449 Add slip number, date and time, and 12-month instalment
+    <id> Add personal test row 2 screenshot
