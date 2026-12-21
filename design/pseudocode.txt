@@ -1,0 +1,56 @@
+CASE 20 - SACCO LOANS - VERSION B
+GROUP D-G10
+PSEUDOCODE - PART 1 ONLY (ISABIRYE STUART)
+
+START
+
+    SET SCHOOL_FEES_RATE = 10
+    SET BUSINESS_RATE = 15
+    SET EMERGENCY_RATE = 5
+    SET MIN_LOAN = 100000
+    SET MAX_LOAN = 20000000
+
+    OUTPUT "SACCO LOAN CALCULATOR"
+    OUTPUT "Client: SACCO Loans Officer"
+    OUTPUT "Group: D-G10"
+    OUTPUT "Case 20, Version B"
+
+    OUTPUT "Select loan type:"
+    OUTPUT "1 - School fees loan (10%)"
+    OUTPUT "2 - Business loan (15%)"
+    OUTPUT "3 - Emergency loan (5%)"
+    OUTPUT "Enter loan type (1, 2 or 3):"
+    INPUT loanType
+
+    IF loanType is not a complete whole-number input THEN
+        OUTPUT "Invalid loan type. Enter a whole number: 1, 2 or 3."
+    ELSE
+        IF loanType < 1 OR loanType > 3 THEN
+            OUTPUT "Invalid loan type. Loan type must be 1, 2 or 3."
+        ELSE
+            OUTPUT "Enter loan amount in UGX (100000 to 20000000):"
+            INPUT loanAmount
+
+            IF loanAmount is not a complete whole-number input THEN
+                OUTPUT "Invalid loan amount. Enter a whole number."
+            ELSE
+                IF loanAmount < MIN_LOAN OR loanAmount > MAX_LOAN THEN
+                    OUTPUT "Invalid loan amount. Enter 100000 to 20000000 UGX."
+                ELSE
+                    [BANISTA ADDS PART 2 HERE: select interest rate,
+                     calculate interest and total, print the loan slip]
+                END IF
+            END IF
+        END IF
+    END IF
+
+END
+
+NOTE FOR THE GROUP:
+- The bracketed handoff is not a C statement and must be replaced by Banista's
+  actual Part 2 pseudocode before the final group file is submitted.
+- In each invalid branch, only the error message is displayed; calculations
+  and the loan slip are inside the valid-input branch.
+- Do not include automatic date/time or 12-month instalments unless the
+  group first approves those extensions and confirms they use taught topics.
+- Agree on one business name/header with the coders so all documents match.

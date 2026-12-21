@@ -1,0 +1,13 @@
+Name: Ssimwogerere Rodney Katende
+Reg. number: VU-BSF-2607-0576-DAY
+Role: Tester and documenter
+
+What I produced:
+- Expected test results reference for rows 0-4 and my personal row 6
+  (tests/expected_results.txt), prepared ahead of the calculation and
+  validation code being finished, so testing can move fast once it lands
+- [to be added] Screenshots for rows 0-4 (tests/row0.png - row4.png)
+- [to be added] Personal test row screenshot, row 6 (tests/row6_Ssimwogerere.png)
+
+My main commits (short commit IDs):
+    b801474 Add expected test results reference for rows 0-4 and personal row 6
