@@ -6,8 +6,10 @@ What I contributed:
     rejection paths and the extensions (12-month instalment, date and time,
     slip number) added to the main flowchart
   - Committed the PDF version (design/flowchart.pdf)
-  - [to be added] Check that the flowchart matches the final src/cw1_g10.c
-  - [to be added] Personal test row 3 screenshot (tests/row3_Nakanwagi.png)
+  - Committed the updated flowchart and PDF that match the final
+    src/cw1_g10.c (loan amount limits added)
+  - Personal test row 3 screenshot (tests/row3_Nakanwagi.png)
 My main commits (short commit IDs):
     eaa7e8b Add rejection paths and extensions to flowchart, export PDF
-    <id> Add personal test row 3 screenshot
+    1a21b2f Add loan amount limits to flowchart and re-export PDF
+    d322c99 Add personal test row 3 screenshot
