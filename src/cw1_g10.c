@@ -1,9 +1,17 @@
+/* SACCO Loan Calculator - ICT 1202 Coursework One
+   Case 20, Version B: flat interest by loan type
+   Group D-G10 */
 #include <stdio.h>
+#include <time.h>
+
+/* Interest rates (%), loan limits (UGX) and repayment period */
 #define SCHOOL_FEES_RATE 10
 #define BUSINESS_RATE 15
 #define EMERGENCY_RATE 5
 #define MIN_LOAN 100000
 #define MAX_LOAN 20000000
+#define INSTALMENT_MONTHS 12
+
 int main(void)
 {
     int loan_type;
@@ -11,7 +19,10 @@ int main(void)
     int rate;
     int interest;
     int total;
+    int instalment;
     const char *loan_name;
+    time_t now;
+    struct tm *t;
 
     /* Program heading */
     printf("====================================\n");
@@ -34,6 +45,7 @@ int main(void)
     printf("------------------------------------\n");
     printf("Minimum: UGX %d\n", MIN_LOAN);
     printf("Maximum: UGX %d\n", MAX_LOAN);
+
     /* Read the loan type */
     printf("\nEnter loan type (1, 2 or 3): ");
     scanf("%d", &loan_type);
@@ -63,16 +75,38 @@ int main(void)
     interest = loan_amount * rate / 100;
     total = loan_amount + interest;
 
+    /* Extension: monthly instalment, rounded up so the loan is fully repaid */
+    instalment = total / INSTALMENT_MONTHS;
+    if (total % INSTALMENT_MONTHS > 0)
+    {
+        instalment = instalment + 1;
+    }
+
+    /* Extension: date and time from the computer clock */
+    now = time(NULL);
+    t = localtime(&now);
+
     /* Print the loan slip with labels and amounts lined up */
     printf("\n====================================\n");
     printf("        LOAN REPAYMENT SLIP\n");
     printf("====================================\n");
+    /* tm_year counts from 1900 and tm_mon from 0 */
+    printf("%-14sSL-%04d%02d%02d-%02d%02d%02d\n", "Slip number:",
+           t->tm_year + 1900, t->tm_mon + 1, t->tm_mday,
+           t->tm_hour, t->tm_min, t->tm_sec);
+    printf("%-14s  %02d/%02d/%04d %02d:%02d\n", "Date and time:",
+           t->tm_mday, t->tm_mon + 1, t->tm_year + 1900,
+           t->tm_hour, t->tm_min);
+    printf("------------------------------------\n");
     printf("%-16s %11s (%d)\n", "Loan type:", loan_name, loan_type);
     printf("%-16s UGX %11d\n", "Loan amount:", loan_amount);
     printf("%-16s     %10d%%\n", "Interest rate:", rate);
     printf("%-16s UGX %11d\n", "Interest:", interest);
     printf("------------------------------------\n");
     printf("%-16s UGX %11d\n", "Total to repay:", total);
+    printf("------------------------------------\n");
+    printf("Suggested plan: %d monthly payments\n", INSTALMENT_MONTHS);
+    printf("%-16s UGX %11d\n", "Each month:", instalment);
     printf("====================================\n");
 
     return 0;
