@@ -1,6 +1,8 @@
 CASE 20 - SACCO LOANS - VERSION B
 GROUP D-G10
-PSEUDOCODE - PART 1 ONLY (ISABIRYE STUART)
+PSEUDOCODE FOR THE WHOLE PROGRAM
+Part 1 (START, header, inputs, validation): Isabirye Stuart
+Part 2 (calculation, extensions, slip, END): Mwambazi Banista
 
 START
 
@@ -9,6 +11,7 @@ START
     SET EMERGENCY_RATE = 5
     SET MIN_LOAN = 100000
     SET MAX_LOAN = 20000000
+    SET INSTALMENT_MONTHS = 12
 
     OUTPUT "SACCO LOAN CALCULATOR"
     OUTPUT "Client: SACCO Loans Officer"
@@ -37,8 +40,44 @@ START
                 IF loanAmount < MIN_LOAN OR loanAmount > MAX_LOAN THEN
                     OUTPUT "Invalid loan amount. Enter 100000 to 20000000 UGX."
                 ELSE
-                    [BANISTA ADDS PART 2 HERE: select interest rate,
-                     calculate interest and total, print the loan slip]
+                    // PART 2: choose the rate and name for the loan type
+                    IF loanType = 1 THEN
+                        SET loanName = "School fees"
+                        SET rate = SCHOOL_FEES_RATE
+                    ELSE
+                        IF loanType = 2 THEN
+                            SET loanName = "Business"
+                            SET rate = BUSINESS_RATE
+                        ELSE
+                            SET loanName = "Emergency"
+                            SET rate = EMERGENCY_RATE
+                        END IF
+                    END IF
+
+                    // Calculation: whole shillings, multiply before dividing
+                    SET interest = loanAmount * rate / 100
+                    SET total = loanAmount + interest
+
+                    // Extension: monthly instalment, rounded up to a whole shilling
+                    SET instalment = total / INSTALMENT_MONTHS (whole-number division)
+                    IF remainder of total / INSTALMENT_MONTHS > 0 THEN
+                        SET instalment = instalment + 1
+                    END IF
+
+                    // Extensions: date and time, and a slip number made from them
+                    GET currentDate and currentTime from the computer clock
+                    SET slipNumber = "SL-" + currentDate (YYYYMMDD) + "-" + currentTime (HHMMSS)
+
+                    // Loan slip: labels and amounts lined up
+                    OUTPUT "LOAN REPAYMENT SLIP"
+                    OUTPUT "Slip number:", slipNumber
+                    OUTPUT "Date and time:", currentDate, currentTime
+                    OUTPUT "Loan type:", loanName, "(code", loanType, ")"
+                    OUTPUT "Loan amount:", "UGX", loanAmount
+                    OUTPUT "Interest rate:", rate, "%"
+                    OUTPUT "Interest:", "UGX", interest
+                    OUTPUT "Total to repay:", "UGX", total
+                    OUTPUT "Monthly instalment (12 months):", "UGX", instalment
                 END IF
             END IF
         END IF
@@ -47,10 +86,9 @@ START
 END
 
 NOTE FOR THE GROUP:
-- The bracketed handoff is not a C statement and must be replaced by Banista's
-  actual Part 2 pseudocode before the final group file is submitted.
 - In each invalid branch, only the error message is displayed; calculations
   and the loan slip are inside the valid-input branch.
-- Do not include automatic date/time or 12-month instalments unless the
-  group first approves those extensions and confirms they use taught topics.
+- The extensions (slip number, date and time, 12-month instalment) follow
+  README.txt, rules.txt and the IPO table. If the coders change them, update
+  Part 2 to match.
 - Agree on one business name/header with the coders so all documents match.
