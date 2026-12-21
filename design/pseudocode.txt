@@ -16,12 +16,17 @@ START
     OUTPUT "SACCO LOAN CALCULATOR"
     OUTPUT "Client: SACCO Loans Officer"
     OUTPUT "Group: D-G10"
-    OUTPUT "Case 20, Version B"
+    OUTPUT "Case: 20, Version B"
 
-    OUTPUT "Select loan type:"
-    OUTPUT "1 - School fees loan (10%)"
-    OUTPUT "2 - Business loan (15%)"
-    OUTPUT "3 - Emergency loan (5%)"
+    OUTPUT "AVAILABLE LOAN TYPES"
+    OUTPUT "1. School fees loan (10%)"
+    OUTPUT "2. Business loan (15%)"
+    OUTPUT "3. Emergency loan (5%)"
+
+    OUTPUT "LOAN AMOUNT LIMITS"
+    OUTPUT "Minimum: UGX", MIN_LOAN
+    OUTPUT "Maximum: UGX", MAX_LOAN
+
     OUTPUT "Enter loan type (1, 2 or 3):"
     INPUT loanType
 
@@ -31,7 +36,7 @@ START
         IF loanType < 1 OR loanType > 3 THEN
             OUTPUT "Invalid loan type. Loan type must be 1, 2 or 3."
         ELSE
-            OUTPUT "Enter loan amount in UGX (100000 to 20000000):"
+            OUTPUT "Enter loan amount in UGX:"
             INPUT loanAmount
 
             IF loanAmount is not a complete whole-number input THEN
@@ -72,12 +77,13 @@ START
                     OUTPUT "LOAN REPAYMENT SLIP"
                     OUTPUT "Slip number:", slipNumber
                     OUTPUT "Date and time:", currentDate, currentTime
-                    OUTPUT "Loan type:", loanName, "(code", loanType, ")"
+                    OUTPUT "Loan type:", loanName, "(", loanType, ")"
                     OUTPUT "Loan amount:", "UGX", loanAmount
                     OUTPUT "Interest rate:", rate, "%"
                     OUTPUT "Interest:", "UGX", interest
                     OUTPUT "Total to repay:", "UGX", total
-                    OUTPUT "Monthly instalment (12 months):", "UGX", instalment
+                    OUTPUT "Suggested plan:", INSTALMENT_MONTHS, "monthly payments"
+                    OUTPUT "Each month:", "UGX", instalment
                 END IF
             END IF
         END IF
