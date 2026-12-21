@@ -1,0 +1,13 @@
+Name:          Nakanwagi Kadondo Sharon
+Reg. number:   VU-BBC-2607-5203-DAY
+Role:          Flowchart designer
+What I contributed:
+  - Committed the full flowchart (design/flowchart.drawio) with the four
+    rejection paths and the extensions (12-month instalment, date and time,
+    slip number) added to the main flowchart
+  - Committed the PDF version (design/flowchart.pdf)
+  - [to be added] Check that the flowchart matches the final src/cw1_g10.c
+  - [to be added] Personal test row 3 screenshot (tests/row3_Nakanwagi.png)
+My main commits (short commit IDs):
+    eaa7e8b Add rejection paths and extensions to flowchart, export PDF
+    <id> Add personal test row 3 screenshot
