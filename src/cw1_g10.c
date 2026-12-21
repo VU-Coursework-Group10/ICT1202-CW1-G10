@@ -8,6 +8,11 @@ int main(void)
 {
     int loan_type;
     int loan_amount;
+    int rate;
+    int interest;
+    int total;
+    const char *loan_name;
+
     /* Program heading */
     printf("====================================\n");
     printf("       SACCO LOAN CALCULATOR\n");
@@ -36,5 +41,39 @@ int main(void)
     /* Read the loan amount */
     printf("Enter loan amount in UGX: ");
     scanf("%d", &loan_amount);
+
+    /* Choose the interest rate and loan name from the loan type */
+    if (loan_type == 1)
+    {
+        loan_name = "School fees";
+        rate = SCHOOL_FEES_RATE;
+    }
+    else if (loan_type == 2)
+    {
+        loan_name = "Business";
+        rate = BUSINESS_RATE;
+    }
+    else
+    {
+        loan_name = "Emergency";
+        rate = EMERGENCY_RATE;
+    }
+
+    /* Flat interest: multiply before dividing so no shillings are lost */
+    interest = loan_amount * rate / 100;
+    total = loan_amount + interest;
+
+    /* Print the loan slip with labels and amounts lined up */
+    printf("\n====================================\n");
+    printf("        LOAN REPAYMENT SLIP\n");
+    printf("====================================\n");
+    printf("%-16s %11s (%d)\n", "Loan type:", loan_name, loan_type);
+    printf("%-16s UGX %11d\n", "Loan amount:", loan_amount);
+    printf("%-16s     %10d%%\n", "Interest rate:", rate);
+    printf("%-16s UGX %11d\n", "Interest:", interest);
+    printf("------------------------------------\n");
+    printf("%-16s UGX %11d\n", "Total to repay:", total);
+    printf("====================================\n");
+
     return 0;
 }
