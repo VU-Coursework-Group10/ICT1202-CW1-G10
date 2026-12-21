@@ -6,8 +6,10 @@ What I produced:
     interest rate from the loan type, calculating the interest and total to
     repay, the extensions (slip number, date and time, 12-month instalment)
     and the output of the loan slip
-  - [to be added] Check that the pseudocode matches the final src/cw1_g10.c
-  - [to be added] Personal test row 6 screenshot (tests/row6_Mwambazi.png)
+  - Committed the updated pseudocode wording that matches the output of the
+    final src/cw1_g10.c
+  - Personal test row 6 screenshot (tests/row6_Mwambazi.png)
 My main commits (short commit IDs):
     2c7ef9b Add Part 2 of pseudocode (calculation, extensions and loan slip)
-    <id> Add personal test row 6 screenshot
+    60df526 Match pseudocode wording to the final program output
+    faaac6e Add personal test row 6 screenshot
