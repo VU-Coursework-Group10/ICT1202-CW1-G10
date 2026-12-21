@@ -5,7 +5,7 @@ What I contributed:
   - Committed the main flowchart source file (design/flowchart.drawio). It
     covers the inputs, validation checks, rate by loan type, interest and
     total calculation, and the loan slip.
-  - [to be added] Personal test row 9 screenshot (tests/row9_Bongonyinge.png)
+  - Personal test row 9 screenshot (tests/row9_Bongonyinge.png)
 My main commits (short commit IDs):
     bcca906 Add main flowchart for Case 20 Version B
-    <id> Add personal test row 9 screenshot
+    56ae733 Add personal test row 9 screenshot
