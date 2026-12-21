@@ -5,7 +5,7 @@ What I contributed:
   - Committed the test screenshots for rows 5 to 9 (tests/row5.png to
     row9.png). Rows 5 to 7 show the correct slip. Rows 8 and 9 show the
     error message and no slip
-  - [to be added] Personal test row 5 screenshot (tests/row5_Kasirye.png)
+  - Personal test row 5 screenshot (tests/row5_Kasirye.png)
 My main commits (short commit IDs):
     aa71722 Add test screenshots for rows 5 to 9
-    <id> Add personal test row 5 screenshot
+    7886d23 Add personal test row 5 screenshot
